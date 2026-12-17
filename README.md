@@ -2,6 +2,20 @@
 
 A structured, headless Blender Python (`bpy` / `bmesh`) AI-agent workflow for generating optimized, trademark-free, game-ready low-to-mid-poly vehicles for **Godot 4** and **Unity**.
 
+![Camo Variants and Multi-Engine LOD Lineup](images/showcase_camos.jpg)
+
+> *All meshes, UVs, PBR atlases, LODs, and multi-engine exports shown above were generated headlessly via Blender Python using `AGENTS.md`.*
+
+## Showcase
+
+### Micro-PBR, Packed Atlas & Live Modular Weapon Swaps
+![Micro-PBR, Packed Atlas and Modular Weapon Swaps](images/showcase_pbr.jpg)
+
+### Civilian & Fleet Examples
+![Civilian Vehicle Showcase](images/showcase_civilian.jpg)
+
+---
+
 ## What It Produces
 - **Strict 6-Phase Build Pipeline** (Blueprint Tracing → Silhouette Shell → Exterior & Fascia → Articulated Doors/Openings → Playable Interior → Chassis & Wheels → Multi-Engine Export) with mandatory visual verification gates after every phase.
 - **Native Quad `.blend` Masters** kept cleanly under `35,000 tris` with automated hygiene assertions (`0` non-manifold edges, `0` floating parts, `0` interior poke-throughs, exact `±X` mirror symmetry, `Scale = (1, 1, 1)`).
@@ -24,4 +38,4 @@ A structured, headless Blender Python (`bpy` / `bmesh`) AI-agent workflow for ge
 
 ## Updates & License
 - **Always pull the latest official version directly from this repository.**
-- See [`LICENSE`](LICENSE) for usage terms (use as-is for personal or commercial games; no redistribution or derivative re-uploads).
+- See [`LICENSE`](LICENSE) for usage terms (free to use and privately edit for personal or commercial projects; no selling, re-hosting, or public redistribution without permission).
