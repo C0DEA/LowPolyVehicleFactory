@@ -2,17 +2,12 @@
 
 A structured, headless Blender Python (`bpy` / `bmesh`) AI-agent workflow for generating optimized, trademark-free, game-ready low-to-mid-poly vehicles for **Godot 4** and **Unity**.
 
-![Camo Variants and Multi-Engine LOD Lineup](images/showcase_camos.jpg)
+![Tactical Fleet Hero Lineup](images/tactical_fleet_hero_lineup.png)
 
 > *All meshes, UVs, PBR atlases, LODs, and multi-engine exports shown above were generated headlessly via Blender Python using `AGENTS.md`.*
 
-## Showcase
-
-### Micro-PBR, Packed Atlas & Live Modular Weapon Swaps
-![Micro-PBR, Packed Atlas and Modular Weapon Swaps](images/showcase_pbr.jpg)
-
-### Civilian & Fleet Examples
-![Civilian Vehicle Showcase](images/showcase_civilian.jpg)
+## Camo Variants & Multi-Engine LOD Lineup
+![Camo Variants and Multi-Engine LOD Lineup](images/phase6_camo_variants_and_lods.png)
 
 ---
 
