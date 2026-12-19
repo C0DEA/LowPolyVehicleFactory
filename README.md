@@ -3,6 +3,9 @@
 A structured, headless Blender Python (`bpy` / `bmesh`) AI-agent workflow for generating optimized, trademark-free, game-ready low-to-mid-poly vehicles for **Godot 4** and **Unity**.
 
 ![Tactical Fleet Hero Lineup](images/tactical_fleet_hero_lineup.png)
+![Tactical Fleet Hero Lineup](images/01_fleet_hero_front_banner.png)
+![Tactical Fleet Hero Lineup](images/02_fleet_hero_rear_banner.png)
+![Tactical Fleet Hero Lineup](images/03_fleet_features_showcase.png)
 
 > *All meshes, UVs, PBR atlases, LODs, and multi-engine exports shown above were generated headlessly via Blender Python using `AGENTS.md`.*
 
